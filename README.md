@@ -5,10 +5,11 @@ I work best where application code meets large amounts of data: I've cut a night
 
 ## What I'm building
 
-<a href="https://github.com/AndreaTani/SqlServerMcp">
-  <img src="SqlServerMcp-github.png" alt="SqlServerMcp: secure SQL Server access for AI agents" width="480">
-</a>
-
+<p>
+  <a href="https://github.com/AndreaTani/SqlServerMcp">
+    <img src="SqlServerMcp-github.png" alt="SqlServerMcp: secure SQL Server access for AI agents" width="480">
+  </a>
+</p>
 
 **[SqlServerMcp](https://github.com/AndreaTani/SqlServerMcp)**: a C# MCP server that gives AI agents safe, read-only access to SQL Server.
 
