@@ -16,12 +16,18 @@ Work in progress: `list_tables` and `describe_table` are done, `query_table` is 
 ## Also
 
 - **[BB_RPG_DiceSet](https://github.com/AndreaTani/BB_RPG_DiceSet)**: a dice library for tabletop RPGs, [on NuGet](https://www.nuget.org/packages/BB_RPG_DiceSet). You can [try it in the browser](https://andreatani.github.io/BB_RPG_DiceSet/).
+  [![NuGet version](https://img.shields.io/nuget/v/BB_RPG_DiceSet?logo=nuget)](https://www.nuget.org/packages/BB_RPG_DiceSet)
 - **[ConwayDesk](https://github.com/AndreaTani/ConwayDesk)**: Conway's Game of Life for the Windows desktop, in WPF.
 
 ## Tools I use
 
-C# · .NET 10 / .NET 8 · ASP.NET Core · SQL Server · T-SQL · Dapper · xUnit · Moq · Docker
+![C#](https://img.shields.io/badge/C%23-512BD4)
+![.NET 10 | 8](https://img.shields.io/badge/.NET-10%20%7C%208-512BD4)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-B3282D)
+![xUnit](https://img.shields.io/badge/tests-xUnit%20%2B%20Moq-2E7D32)
+![Docker](https://img.shields.io/badge/Docker-1D63ED?logo=docker&logoColor=white)
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/andrea-tani/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andrea--tani-0A66C2)](https://www.linkedin.com/in/andrea-tani/)
